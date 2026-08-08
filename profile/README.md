@@ -4,7 +4,7 @@
 
 **Secure information systems and AI-enabled workflows for better control of data and operations.**
 
-CYXWIZ COMPUTER SYSTEMS L.L.C - S.P.C is a software engineering company licensed in Abu Dhabi, United Arab Emirates.
+CYXWIZ COMPUTER SYSTEMS is a software engineering company.
 
 [Website](https://web-psi-drab.vercel.app/) | [Documentation](https://web-psi-drab.vercel.app/docs) | [Sponsor](https://github.com/sponsors/CYXWIZ-Lab) | [Repositories](https://github.com/orgs/CYXWIZ-Lab/repositories)
 
@@ -64,7 +64,6 @@ Start with the workflow, users, existing systems, approved data, constraints, an
 
 - **Project, product, and partnership enquiries:** [visit our website](https://web-psi-drab.vercel.app/)
 - **Repository questions:** use the issue tracker in the relevant public repository
-- **Location:** Abu Dhabi, United Arab Emirates
 
 ## Registered focus
 
@@ -74,4 +73,4 @@ Start with the workflow, users, existing systems, approved data, constraints, an
 
 Public repositories, demonstrations, and research are presented with explicit boundaries. Enterprise use depends on appropriate licence, security, privacy, data, integration, and acceptance review.
 
-Copyright (c) 2026 CYXWIZ COMPUTER SYSTEMS L.L.C - S.P.C. All rights reserved.
+Copyright (c) 2026 CYXWIZ COMPUTER SYSTEMS. All rights reserved.
