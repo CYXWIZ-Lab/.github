@@ -1,76 +1,113 @@
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/CYXWIZ-Lab/.github/main/profile/assets/logo.png" alt="CYXWIZ" width="96" />
+
 # CYXWIZ
 
-**Secure information systems and AI-enabled workflows for better control of data and operations.**
+**Intelligence that stays yours.**
 
-CYXWIZ COMPUTER SYSTEMS is a software engineering company.
+Enterprise AI, secure information systems and controlled AI workflows for enterprises and governments,
+running on your premises or in your cloud. Built in the UAE, for the world.
 
-[Website](https://web-psi-drab.vercel.app/) | [Documentation](https://web-psi-drab.vercel.app/docs) | [Sponsor](https://github.com/sponsors/CYXWIZ-Lab) | [Repositories](https://github.com/orgs/CYXWIZ-Lab/repositories)
+[Website](https://cyxwiz.ai) · [Products](https://cyxwiz.ai/products/) · [Solutions](https://cyxwiz.ai/solutions/) · [Engine docs](https://github.com/CYXWIZ-Lab/CYXWIZ/tree/master/docs) · [Download the Engine](https://github.com/CYXWIZ-Lab/CYXWIZ/releases) · [Contact](https://cyxwiz.ai/contact/)
 
 </div>
 
-## What we build
+---
 
-CYXWIZ COMPUTER SYSTEMS helps organisations turn operational needs into reliable software through discovery, focused prototypes, implementation, and clearly scoped support.
+<div align="center">
+<a href="https://cyxwiz.ai/media/v/hero-train-resnet.mp4"><img src="https://raw.githubusercontent.com/CYXWIZ-Lab/.github/main/profile/assets/engine-training.webp" alt="Training ResNet, watched live in the CyxWiz Engine Studio Debugger" width="820" /></a>
+<br />
+<sub>Training ResNet, watched live in the Studio Debugger of CyxWiz Engine · 3× speed · <a href="https://cyxwiz.ai/media/v/hero-train-resnet.mp4">full video</a></sub>
+</div>
 
-- **Custom backend and business systems** - APIs, integrations, internal applications, and web platforms designed around defined workflows.
-- **AI and document workflows** - extraction, classification, routing, retrieval, and human-reviewed assistance using approved data and models.
-- **Operational data systems** - validated data pipelines, repeatable reporting, dashboards, and alerts built around agreed business questions.
-- **Controlled developer AI integration** - documented boundaries for source code, prompts, generated output, access, and intellectual-property handling.
+## What we do
 
-## How we work
+We build AI systems that an organisation owns and controls, and we build them on technology we make ourselves.
 
-| Stage | Purpose |
-|---|---|
-| **Discovery** | Define the problem, users, data, constraints, risks, and acceptance criteria. |
-| **Prototype** | Test the critical workflow within an agreed and measurable scope. |
-| **Implementation** | Deliver through visible milestones, testing, review, and acceptance. |
-| **Support** | Maintain and improve the system within clear service boundaries. |
+- **AI workflows and document automation**: extraction, classification, routing and retrieval on approved data, with people reviewing the decisions that matter.
+- **Data pipelines and operational dashboards**: validated pipelines, repeatable reporting and alerts around agreed business questions.
+- **Custom backend and business systems**: APIs, integrations and internal applications built around a defined workflow.
+- **Controlled developer-AI integration**: clear boundaries for source code, prompts, generated output and access.
 
-We start with the operational problem and build only what the validated scope needs.
+Every engagement starts small: we study one decision and your data, build a working model on it, measure it the way you decide, then put it into production on your infrastructure and train your team.
 
-## Why CYXWIZ
+## Built with our own technology
 
-- Problem-first scoping around the organisation's actual workflow, users, systems, and constraints.
-- AI and data integrations designed around approved access, human review, and accountable use.
-- Defined milestones, acceptance criteria, documentation, and handover.
-- Internal product engineering that strengthens our wider software-delivery capability.
+Each clip is a real run in CyxWiz Engine. Click one for the full video.
 
-## Public engineering work
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://cyxwiz.ai/media/v/cheetah.mp4"><img src="https://raw.githubusercontent.com/CYXWIZ-Lab/.github/main/profile/assets/cheetah.webp" alt="A simulated robot learning to run" width="100%" /></a>
+      <br /><b>Acts in the physical world</b>
+      <br /><sub>Control learned in simulation first · 1M practice steps, above the published reference</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://cyxwiz.ai/media/v/digits.mp4"><img src="https://raw.githubusercontent.com/CYXWIZ-Lab/.github/main/profile/assets/digits.webp" alt="Handwritten digit recognition" width="100%" /></a>
+      <br /><b>Sees what matters</b>
+      <br /><sub>Vision that learns from your images · 98.3% on 1,007 handwritten digits it never saw</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://cyxwiz.ai/media/v/explain.mp4"><img src="https://raw.githubusercontent.com/CYXWIZ-Lab/.github/main/profile/assets/explain.webp" alt="Explanations of a model's answers" width="100%" /></a>
+      <br /><b>Explains itself</b>
+      <br /><sub>Grad-CAM, saliency and integrated gradients on every mistake</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://cyxwiz.ai/media/v/energy-forecast.mp4"><img src="https://raw.githubusercontent.com/CYXWIZ-Lab/.github/main/profile/assets/energy-forecast.webp" alt="Energy demand forecast" width="100%" /></a>
+      <br /><b>Forecasts</b>
+      <br /><sub>Demand every 15 minutes from a week of meter readings · 15% lower error than "same as yesterday"</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://cyxwiz.ai/media/v/truck-failures.mp4"><img src="https://raw.githubusercontent.com/CYXWIZ-Lab/.github/main/profile/assets/truck-failures.webp" alt="Predicting truck failures from sensor readings" width="100%" /></a>
+      <br /><b>Anticipates failures</b>
+      <br /><sub>From 170 sensor readings, before the truck reaches the road · caught 361 of 375 failures</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://cyxwiz.ai/media/v/segments.mp4"><img src="https://raw.githubusercontent.com/CYXWIZ-Lab/.github/main/profile/assets/segments.webp" alt="Customer segments found by behaviour" width="100%" /></a>
+      <br /><b>Understands customers</b>
+      <br /><sub>Groups customers by how they behave · 248 customers, 4 segments found</sub>
+    </td>
+  </tr>
+</table>
 
-| Project | Status | What it demonstrates |
-|---|---|---|
-| [**CyxWiz Engine**](https://github.com/CYXWIZ-Lab/CYXWIZ) | Working demonstration | Machine-learning and systems-engineering workflows across a desktop engine, backend services, and related platform components. |
-| [**CyxCloud**](https://github.com/CYXWIZ-Lab/cyxcloud) | Technical preview | Engineering work around distributed storage, file access, and integration with the wider CyxWiz technical ecosystem. |
+## Open-source projects
 
-These repositories demonstrate engineering direction and technical capability. They are not claims of client deployment results, production readiness, regulatory approval, or guaranteed performance. Review each repository's status, licence, security model, documentation, and integration requirements before use.
+| Project | What it is | Status | Licence |
+| --- | --- | --- | --- |
+| [**CyxWiz Engine**](https://github.com/CYXWIZ-Lab/CYXWIZ) | A visual machine-learning workspace: build a model as a graph, prepare data, train on NVIDIA, AMD or Intel graphics or the CPU, watch training live, explain the results and export the model. Includes the Compute Node for training on other machines. | Alpha, [free to download](https://github.com/CYXWIZ-Lab/CYXWIZ/releases) | [AGPL-3.0](https://github.com/CYXWIZ-Lab/CYXWIZ/blob/master/LICENSE) |
+| [**CyxCloud**](https://github.com/CYXWIZ-Lab/cyxcloud) | Distributed storage for files and training datasets, with an S3-style gateway and a command-line client. | Technical preview | [MIT](https://github.com/CYXWIZ-Lab/cyxcloud/blob/main/LICENSE) |
+| [**CyxSheath**](https://github.com/CYXWIZ-Lab/cyxsheath) | Research on fail-closed supervision of AI coding agents: it freezes the task, runs changes in isolation, checks them independently and accepts, rejects or abstains. | Research | Not published yet |
 
-## Licensing and use
+CyxCloud from the command line:
 
-Licensing is repository-specific; public visibility does not create organisation-wide reuse rights.
+```bash
+cyxcloud login --server <server-address>
+cyxcloud dataset put ./my-images --name my-images
+```
 
-- [**CYXWIZ-owned software**](https://github.com/CYXWIZ-Lab/CYXWIZ/blob/Nodes_Implementation/LICENSE), including CyxWiz Engine, is licensed under the CYXWIZ Commercial Source and Evaluation License, Version 1.0. Source may be used for internal, non-production evaluation; any production or commercial use must be expressly authorised in a signed order form, statement of work, commercial licence, or other written agreement.
-- The commercial licence does not grant rights to operate the software as a service for third parties, resell, distribute, sublicense, build a competing product, or use it beyond the agreed scope.
-- [**CyxCloud**](https://github.com/CYXWIZ-Lab/cyxcloud/blob/main/LICENSE) is published under the MIT License.
-- Third-party and open-source components remain subject to their own licence terms.
-- Ownership and permitted use of client-specific deliverables are defined in the applicable signed agreement or statement of work.
+The Engine's [documentation](https://github.com/CYXWIZ-Lab/CYXWIZ/tree/master/docs) covers installing it, the tutorials, every node, the Python library, the plugin SDK, the Compute Node and CyxCloud.
 
-The licence published in each repository is the controlling source for that repository.
+## Research
 
-## Working with CYXWIZ
+<table>
+  <tr>
+    <td width="45%"><img src="https://raw.githubusercontent.com/CYXWIZ-Lab/.github/main/profile/assets/cyxsim.jpg" alt="CyxSim Studio: a simulated kitchen with a robot arm" width="100%" /></td>
+    <td valign="top">
+      <b>CyxSim</b> (research)<br />
+      Robots and machines built and simulated before the real thing: a kitchen with a robot arm and a walking robot, a sorting cell designed before the factory. Simulation runs feed training in CyxWiz Engine.
+    </td>
+  </tr>
+</table>
 
-Start with the workflow, users, existing systems, approved data, constraints, and required outcome. We can then determine whether the appropriate next step is discovery, a prototype, implementation, or no build at all.
+## Work with us
 
-- **Project, product, and partnership enquiries:** [visit our website](https://web-psi-drab.vercel.app/)
-- **Repository questions:** use the issue tracker in the relevant public repository
+- **Projects, products and partnerships:** [cyxwiz.ai/contact](https://cyxwiz.ai/contact/) or [contact@cyxwiz.ai](mailto:contact@cyxwiz.ai)
+- **Questions about a repository:** open an issue in that repository
+- Abu Dhabi, United Arab Emirates
 
-## Registered focus
+Licensing is per repository: the licence file in each repository is the one that applies. Third-party components keep their own licences.
 
-- Computer Systems and Software Designing
-- Artificial Intelligence Developing Services
-- Network Websites Designing
-
-Public repositories, demonstrations, and research are presented with explicit boundaries. Enterprise use depends on appropriate licence, security, privacy, data, integration, and acceptance review.
-
-Copyright (c) 2026 CYXWIZ COMPUTER SYSTEMS. All rights reserved.
+<sub>© 2026 CYXWIZ COMPUTER SYSTEMS L.L.C - S.P.C</sub>
