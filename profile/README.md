@@ -79,7 +79,6 @@ Each clip is a real run in CyxWiz Engine. Click one for the full video.
 | --- | --- | --- | --- |
 | [**CyxWiz Engine**](https://github.com/CYXWIZ-Lab/CYXWIZ) | A visual machine-learning workspace: build a model as a graph, prepare data, train on NVIDIA, AMD or Intel graphics or the CPU, watch training live, explain the results and export the model. Includes the Compute Node for training on other machines. | Alpha, [free to download](https://github.com/CYXWIZ-Lab/CYXWIZ/releases) | [AGPL-3.0](https://github.com/CYXWIZ-Lab/CYXWIZ/blob/master/LICENSE) |
 | [**CyxCloud**](https://github.com/CYXWIZ-Lab/cyxcloud) | Distributed storage for files and training datasets, with an S3-style gateway and a command-line client. | Technical preview | [MIT](https://github.com/CYXWIZ-Lab/cyxcloud/blob/main/LICENSE) |
-| [**CyxSheath**](https://github.com/CYXWIZ-Lab/cyxsheath) | Research on fail-closed supervision of AI coding agents: it freezes the task, runs changes in isolation, checks them independently and accepts, rejects or abstains. | Research | Not published yet |
 
 CyxCloud from the command line:
 
