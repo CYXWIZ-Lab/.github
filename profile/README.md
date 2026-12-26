@@ -106,6 +106,7 @@ The Engine's [documentation](https://github.com/CYXWIZ-Lab/CYXWIZ/tree/master/do
 
 - **Projects, products and partnerships:** [cyxwiz.ai/contact](https://cyxwiz.ai/contact/) or [contact@cyxwiz.ai](mailto:contact@cyxwiz.ai)
 - **Questions about a repository:** open an issue in that repository
+- **Sponsor the open-source projects:** [github.com/sponsors/CYXWIZ-Lab](https://github.com/sponsors/CYXWIZ-Lab)
 - Abu Dhabi, United Arab Emirates
 
 Licensing is per repository: the licence file in each repository is the one that applies. Third-party components keep their own licences.
