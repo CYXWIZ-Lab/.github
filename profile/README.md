@@ -9,16 +9,16 @@
 Enterprise AI, secure information systems and controlled AI workflows for enterprises and governments,
 running on your premises or in your cloud. Built in the UAE, for the world.
 
-[Website](https://cyxwiz.ai) · [Products](https://cyxwiz.ai/products/) · [Solutions](https://cyxwiz.ai/solutions/) · [Engine docs](https://github.com/CYXWIZ-Lab/CYXWIZ/tree/master/docs) · [Download the Engine](https://github.com/CYXWIZ-Lab/CYXWIZ/releases) · [Contact](https://cyxwiz.ai/contact/)
+[Website](https://cyxwiz.ai) · [Products](https://cyxwiz.ai/products/) · [Solutions](https://cyxwiz.ai/solutions/) · [Engine docs](https://engine.cyxwiz.ai/docs) · [Download the Engine](https://engine.cyxwiz.ai/download) · [Contact](https://cyxwiz.ai/contact/)
 
 </div>
 
 ---
 
 <div align="center">
-<a href="https://cyxwiz.ai/media/v/hero-train-resnet.mp4"><img src="https://raw.githubusercontent.com/CYXWIZ-Lab/.github/main/profile/assets/engine-training.webp" alt="Training ResNet, watched live in the CyxWiz Engine Studio Debugger" width="820" /></a>
+<a href="https://engine.cyxwiz.ai"><img src="https://raw.githubusercontent.com/CYXWIZ-Lab/.github/main/profile/assets/engine-training.webp" alt="Training ResNet, watched live in the CyxWiz Engine Studio Debugger" width="820" /></a>
 <br />
-<sub>Training ResNet, watched live in the Studio Debugger of CyxWiz Engine · 3× speed · <a href="https://cyxwiz.ai/media/v/hero-train-resnet.mp4">full video</a></sub>
+<sub>Training ResNet, watched live in the Studio Debugger of CyxWiz Engine · 3× speed · <a href="https://engine.cyxwiz.ai">see the Engine</a></sub>
 </div>
 
 ## What we do
@@ -34,39 +34,39 @@ Every engagement starts small: we study one decision and your data, build a work
 
 ## Built with our own technology
 
-Each clip is a real run in CyxWiz Engine. Click one for the full video.
+Each clip is a real run in [CyxWiz Engine](https://engine.cyxwiz.ai).
 
 <table>
   <tr>
     <td width="33%" align="center" valign="top">
-      <a href="https://cyxwiz.ai/media/v/cheetah.mp4"><img src="https://raw.githubusercontent.com/CYXWIZ-Lab/.github/main/profile/assets/cheetah-169.webp" alt="A simulated robot learning to run" width="100%" /></a>
+      <a href="https://engine.cyxwiz.ai"><img src="https://raw.githubusercontent.com/CYXWIZ-Lab/.github/main/profile/assets/cheetah-169.webp" alt="A simulated robot learning to run" width="100%" /></a>
       <br /><b>Acts in the physical world</b>
       <br /><sub>Control learned in simulation first · 1M practice steps, above the published reference</sub>
     </td>
     <td width="33%" align="center" valign="top">
-      <a href="https://cyxwiz.ai/media/v/digits.mp4"><img src="https://raw.githubusercontent.com/CYXWIZ-Lab/.github/main/profile/assets/digits-169.webp" alt="Handwritten digit recognition" width="100%" /></a>
+      <a href="https://engine.cyxwiz.ai"><img src="https://raw.githubusercontent.com/CYXWIZ-Lab/.github/main/profile/assets/digits-169.webp" alt="Handwritten digit recognition" width="100%" /></a>
       <br /><b>Sees what matters</b>
       <br /><sub>Vision that learns from your images · 98.3% on 1,007 handwritten digits it never saw</sub>
     </td>
     <td width="33%" align="center" valign="top">
-      <a href="https://cyxwiz.ai/media/v/explain.mp4"><img src="https://raw.githubusercontent.com/CYXWIZ-Lab/.github/main/profile/assets/explain-169.webp" alt="Explanations of a model's answers" width="100%" /></a>
+      <a href="https://engine.cyxwiz.ai"><img src="https://raw.githubusercontent.com/CYXWIZ-Lab/.github/main/profile/assets/explain-169.webp" alt="Explanations of a model's answers" width="100%" /></a>
       <br /><b>Explains itself</b>
       <br /><sub>Grad-CAM, saliency and integrated gradients on every mistake</sub>
     </td>
   </tr>
   <tr>
     <td width="33%" align="center" valign="top">
-      <a href="https://cyxwiz.ai/media/v/energy-forecast.mp4"><img src="https://raw.githubusercontent.com/CYXWIZ-Lab/.github/main/profile/assets/energy-forecast-169.webp" alt="Energy demand forecast" width="100%" /></a>
+      <a href="https://engine.cyxwiz.ai"><img src="https://raw.githubusercontent.com/CYXWIZ-Lab/.github/main/profile/assets/energy-forecast-169.webp" alt="Energy demand forecast" width="100%" /></a>
       <br /><b>Forecasts</b>
       <br /><sub>Demand every 15 minutes from a week of meter readings · 15% lower error than "same as yesterday"</sub>
     </td>
     <td width="33%" align="center" valign="top">
-      <a href="https://cyxwiz.ai/media/v/truck-failures.mp4"><img src="https://raw.githubusercontent.com/CYXWIZ-Lab/.github/main/profile/assets/truck-failures-169.webp" alt="Predicting truck failures from sensor readings" width="100%" /></a>
+      <a href="https://engine.cyxwiz.ai"><img src="https://raw.githubusercontent.com/CYXWIZ-Lab/.github/main/profile/assets/truck-failures-169.webp" alt="Predicting truck failures from sensor readings" width="100%" /></a>
       <br /><b>Anticipates failures</b>
       <br /><sub>From 170 sensor readings, before the truck reaches the road · caught 361 of 375 failures</sub>
     </td>
     <td width="33%" align="center" valign="top">
-      <a href="https://cyxwiz.ai/media/v/segments.mp4"><img src="https://raw.githubusercontent.com/CYXWIZ-Lab/.github/main/profile/assets/segments-169.webp" alt="Customer segments found by behaviour" width="100%" /></a>
+      <a href="https://engine.cyxwiz.ai"><img src="https://raw.githubusercontent.com/CYXWIZ-Lab/.github/main/profile/assets/segments-169.webp" alt="Customer segments found by behaviour" width="100%" /></a>
       <br /><b>Understands customers</b>
       <br /><sub>Groups customers by how they behave · 248 customers, 4 segments found</sub>
     </td>
@@ -87,7 +87,7 @@ cyxcloud login --server <server-address>
 cyxcloud dataset put ./my-images --name my-images
 ```
 
-The Engine's [documentation](https://github.com/CYXWIZ-Lab/CYXWIZ/tree/master/docs) covers installing it, the tutorials, every node, the Python library, the plugin SDK, the Compute Node and CyxCloud.
+The Engine's [documentation](https://engine.cyxwiz.ai/docs) covers installing it, the tutorials, every node, the Python library, the plugin SDK, the Compute Node and CyxCloud.
 
 ## Research
 
